@@ -1,0 +1,4 @@
+pdfplumber
+pytesseract
+openai
+python-dotenv

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Insurance Claims Automation</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🚗 Insurance Claims Processing</h1>
+    <p class="subtitle">
+      Upload FNOL (First Notice of Loss) document to auto-route the claim
+    </p>
+
+    <div class="upload-box">
+      <input type="file" id="fileInput" accept=".pdf,.txt">
+      <button onclick="processClaim()">Process Claim</button>
+    </div>
+
+    <div id="loading" class="hidden">⏳ Processing...</div>
+
+    <div id="result" class="hidden">
+      <h2>📊 Claim Result</h2>
+
+      <div class="card">
+        <strong>Recommended Route:</strong>
+        <span id="route"></span>
+      </div>
+
+      <div class="card">
+        <strong>Reasoning:</strong>
+        <p id="reason"></p>
+      </div>
+
+      <div class="card">
+        <strong>Missing Fields:</strong>
+        <ul id="missingFields"></ul>
+      </div>
+
+      <div class="card">
+        <strong>Extracted Fields:</strong>
+        <pre id="extractedFields"></pre>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

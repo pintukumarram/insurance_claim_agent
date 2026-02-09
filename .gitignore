@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+.env
+.env.*
+instance/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.log
+.DS_Store
+.idea/
+.vscode/
+# Ignore the templates directory if you don't want to track HTML files
